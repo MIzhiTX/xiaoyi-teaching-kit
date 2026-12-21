@@ -2,24 +2,32 @@
 
 桃李智翼是一款 Windows 教师工作台，支持整理题库、组卷、管理错题和辅助阅卷。
 
-**[下载 Windows 安装包（v2.4.41，x64）](https://tlzytec.com/downloads/TaoLiZhiYi_2.4.41_x64-setup.exe)** · [官网最新下载与安装说明](https://tlzytec.com/#download) · [查看开源代码](src/)
+**[下载 Windows 安装包（v2.4.49，x64）](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/TaoLiZhiYi_2.4.49_x64-setup.exe)** · [官网最新下载与安装说明](https://tlzytec.com/#download) · [更新公告](https://tlzytec.com/workbench/) · [查看开源代码](src/)
 
 ## 下载安装
 
-支持 Windows 10 / 11 x64，需安装 Microsoft Edge WebView2。个人教师可按[软件许可](https://tlzytec.com/downloads/LICENSE.txt)免费使用。已有更高版本时请保留原版本，升级前先备份资料并退出工作台。
+支持 Windows 10 / 11 x64，需安装 Microsoft Edge WebView2。个人教师可按[软件许可](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/LICENSE.txt)免费使用。已有更高版本时请保留原版本，升级前先备份资料并退出工作台。
 
-上面的直链指向官网已发布的标准版，大小 164.31 MiB。该安装包未加 Windows 代码签名，请在运行前核对 [SHA-256 摘要](https://tlzytec.com/downloads/SHA256SUMS.txt)。使用 GitHub 的 Download ZIP 只会下载本仓库中的开放文件。
+官网标准版大小为 166.32 MiB。该安装包未加 Windows 代码签名，请在运行前核对 [SHA-256 摘要](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/SHA256SUMS.txt)。GitHub 的 Download ZIP 只包含本仓库中的开放文件。
 
-> **版本提示**　v2.4.41 提供 AI 阅卷资料核对，尚无「我的技能」导入入口。下方教学流程适用于已提供该入口的版本。新版本开放情况请查看官网下载页。
+**升级提示**　v2.4.48 用户可在「更新公告」中检查更新。v2.4.47 及更早版本请先保存草稿、备份本机资料，退出工作台和阅卷窗口，再下载新版安装到原目录，无需卸载。后续版本请以[官网下载页](https://tlzytec.com/#download)为准。
+
+## v2.4.49 更新 · 技能市场与语文课件
+
+打开首页或小翼会话栏里的「技能市场」，选择预装的「语文课件制作」。第一次使用可以保留《小圣施威降大圣》，点击「本机起稿」，无需题库或 API 密钥。
+
+- **课堂游戏**　两关词义连线支持提示、重试和重玩。随时点「继续上课」回到下一张课文页。
+- **可编辑 PPT**　教师版保留游戏、板书和备注，学生版移除核对页、板书、教师备注和游戏。分发前请核对自己填入的内容。
+- **同步教学流程**　在市场内点「同步在线目录」，查看本仓库的示例，核对后安装到自己的资料库。云端 AI 需自行向服务商购买并配置 API。
 
 ## 开源范围
 
 | 内容 | 取得方式 | 授权 |
 | --- | --- | --- |
-| Windows 桌面软件 | [官网下载](https://tlzytec.com/#download) | [免费专有软件许可](https://tlzytec.com/downloads/LICENSE.txt)，完整客户端与服务端源码未公开 |
+| Windows 桌面软件 | [官网下载](https://tlzytec.com/#download) | [免费专有软件许可](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/LICENSE.txt)，完整客户端与服务端源码未公开 |
 | 小翼教学流程、格式检查、题号匹配、示例与文档 | [教学流程](skills/) 和 [源代码](src/) | [MPL-2.0](LICENSE)，可单独使用和改进 |
 
-详细说明见[隐私说明](https://tlzytec.com/downloads/PRIVACY.md)和[第三方组件声明](https://tlzytec.com/downloads/THIRD_PARTY_NOTICES.txt)。
+详细说明见[隐私说明](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/PRIVACY.md)和[第三方组件声明](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/THIRD_PARTY_NOTICES.txt)。
 
 ## 给老师 · 选一份流程
 
