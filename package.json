@@ -1,7 +1,7 @@
 {
-  "name": "xiaoyi-teaching-kit",
+  "name": "taolizhiyi",
   "version": "0.1.0",
-  "description": "小翼教学流程示例和独立的试题答案配对工具",
+  "description": "桃李智翼教师工作台的小翼教学流程、格式检查和题号匹配工具",
   "private": true,
   "type": "module",
   "license": "MPL-2.0",
