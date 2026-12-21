@@ -1,8 +1,25 @@
 # 桃李智翼
 
-这是桃李智翼教师工作台的部分开源仓库。你可以把教学流程复制到工作台的 AI 智能体「小翼」中，从题库选 3 道有理数练习题，整理近一个月的错题，或准备一节 40 分钟的复习课。
+桃李智翼是一款 Windows 教师工作台，支持整理题库、组卷、管理错题和辅助阅卷。
 
-**开源范围包括教学流程、流程格式检查和题号匹配代码。** 题号匹配模块可独立使用。完整客户端、在线服务及安装包均不在本仓库发布。
+**[下载 Windows 安装包（v2.4.41，x64）](https://tlzytec.com/downloads/TaoLiZhiYi_2.4.41_x64-setup.exe)** · [官网最新下载与安装说明](https://tlzytec.com/#download) · [查看开源代码](src/)
+
+## 下载安装
+
+支持 Windows 10 / 11 x64，需安装 Microsoft Edge WebView2。个人教师可按[软件许可](https://tlzytec.com/downloads/LICENSE.txt)免费使用。已有更高版本时请保留原版本，升级前先备份资料并退出工作台。
+
+上面的直链指向官网已发布的标准版，大小 164.31 MiB。该安装包未加 Windows 代码签名，请在运行前核对 [SHA-256 摘要](https://tlzytec.com/downloads/SHA256SUMS.txt)。使用 GitHub 的 Download ZIP 只会下载本仓库中的开放文件。
+
+> **版本提示**　v2.4.41 提供 AI 阅卷资料核对，尚无「我的技能」导入入口。下方教学流程适用于已提供该入口的版本。新版本开放情况请查看官网下载页。
+
+## 开源范围
+
+| 内容 | 取得方式 | 授权 |
+| --- | --- | --- |
+| Windows 桌面软件 | [官网下载](https://tlzytec.com/#download) | [免费专有软件许可](https://tlzytec.com/downloads/LICENSE.txt)，完整客户端与服务端源码未公开 |
+| 小翼教学流程、格式检查、题号匹配、示例与文档 | [教学流程](skills/) 和 [源代码](src/) | [MPL-2.0](LICENSE)，可单独使用和改进 |
+
+详细说明见[隐私说明](https://tlzytec.com/downloads/PRIVACY.md)和[第三方组件声明](https://tlzytec.com/downloads/THIRD_PARTY_NOTICES.txt)。
 
 ## 给老师 · 选一份流程
 
@@ -12,7 +29,7 @@
 | [错题巩固](skills/02-review-mistakes.json) | 本机已有错题记录和可供筛选的练习 | 时间范围。在工作台内选择班级和学生 |
 | [复习讲义](skills/03-review-lesson.json) | 确定课程、课题和课时 | 将有理数替换为本节课的主题 |
 
-使用支持「我的技能」的教师工作台即可，无需安装开发工具。找不到该入口时，请核对所用版本是否已支持教学流程导入。
+小翼是桃李智翼内的 AI 智能体。使用教学流程无需安装开发工具。
 
 1. 打开上表中的一份文件，复制完整的 JSON。也可以直接复制下方示例。
 2. 在小翼中打开「我的技能」，展开「导入或分享教学流程」，粘贴后点「载入并检查」。
@@ -59,4 +76,4 @@ node --test tests/matching.test.mjs tests/skills.test.mjs
 
 ## 许可
 
-本仓库中的代码、示例与文档按 [Mozilla Public License 2.0](LICENSE) 提供。许可范围仅限本仓库文件。项目名称与标志的使用权、完整教师工作台以及其他服务均不在授权范围内。
+本仓库的代码、示例与文档按 [Mozilla Public License 2.0](LICENSE) 提供。该许可仅适用于本仓库的开放文件，不授予桃李智翼的品牌、标志、完整软件或在线服务的使用权。官网下载的软件适用其随附许可。
