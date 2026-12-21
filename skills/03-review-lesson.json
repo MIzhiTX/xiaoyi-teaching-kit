@@ -1,0 +1,8 @@
+{
+  "format": "xiaoyi-skill-v1",
+  "name": "复习讲义",
+  "prompt": "准备七年级数学复习课，40 分钟，课题为有理数",
+  "actions": [
+    "lesson"
+  ]
+}

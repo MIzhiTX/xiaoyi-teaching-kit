@@ -1,0 +1,9 @@
+{
+  "format": "xiaoyi-skill-v1",
+  "name": "七年级有理数练习",
+  "prompt": "给七年级数学有理数组卷，3 道选择题",
+  "actions": [
+    "search",
+    "paper"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "format": "xiaoyi-skill-v1",
+  "name": "错题巩固",
+  "prompt": "整理最近一个月待巩固的错题，并找同类练习",
+  "actions": [
+    "mistakes",
+    "similar"
+  ]
+}
