@@ -2,17 +2,25 @@
 
 桃李智翼是一款 Windows 教师工作台，支持整理题库、组卷、管理错题和辅助阅卷。
 
-**[下载 Windows 安装包（v2.4.49，x64）](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/TaoLiZhiYi_2.4.49_x64-setup.exe)** · [官网最新下载与安装说明](https://tlzytec.com/#download) · [更新公告](https://tlzytec.com/workbench/) · [查看开源代码](src/)
+**[下载 Windows 安装包（v2.4.54，x64）](https://tlzytec.com/workbench/files/af9f86afcaaf5d98724a400aa42be9cb5b47100020cc1aeba20ac1294a652291/TaoLiZhiYi_2.4.54_x64-setup.exe)** · [官网最新下载与安装说明](https://tlzytec.com/#download) · [更新公告](https://tlzytec.com/workbench/) · [查看开源代码](src/)
 
 ## 下载安装
 
-支持 Windows 10 / 11 x64，需安装 Microsoft Edge WebView2。个人教师可按[软件许可](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/LICENSE.txt)免费使用。已有更高版本时请保留原版本，升级前先备份资料并退出工作台。
+支持 Windows 10 / 11 x64，需安装 Microsoft Edge WebView2。个人教师可按[软件许可](https://tlzytec.com/workbench/files/af9f86afcaaf5d98724a400aa42be9cb5b47100020cc1aeba20ac1294a652291/LICENSE.txt)免费使用。已有更高版本时请保留原版本，升级前先备份资料并退出工作台。
 
-官网标准版大小为 166.32 MiB。该安装包未加 Windows 代码签名，请在运行前核对 [SHA-256 摘要](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/SHA256SUMS.txt)。GitHub 的 Download ZIP 只包含本仓库中的开放文件。
+官网标准版大小为 166.81 MiB。该安装包未加 Windows 代码签名，请在运行前核对 [SHA-256 摘要](https://tlzytec.com/workbench/files/af9f86afcaaf5d98724a400aa42be9cb5b47100020cc1aeba20ac1294a652291/SHA256SUMS.txt)。GitHub 的 Download ZIP 只包含本仓库中的开放文件。
 
-**升级提示**　v2.4.48 用户可在「更新公告」中检查更新。v2.4.47 及更早版本请先保存草稿、备份本机资料，退出工作台和阅卷窗口，再下载新版安装到原目录，无需卸载。后续版本请以[官网下载页](https://tlzytec.com/#download)为准。
+**升级提示**　v2.4.48 至 v2.4.53 用户可在「更新公告」中检查更新。v2.4.47 及更早版本请先保存草稿、备份本机资料，退出工作台和阅卷窗口，再下载新版安装到原目录，无需卸载。后续版本请以[官网下载页](https://tlzytec.com/#download)为准。
 
-## v2.4.49 更新 · 技能市场与语文课件
+## v2.4.54 更新 · 小翼工具箱
+
+把一份教案拖入小翼，可以请它「把这份教案整理成课堂课件，再制作一张 A4 学习单，答案另页」。打开「小翼 → 工作 → 自动 → 工具箱」，按需选择工具。
+
+- **文稿与附件**　支持连续追问、拖入多个文件、粘贴截图、生成或修改常用办公文稿。改稿保留原件。发给学生前，请复核页数、公式、统计合计和参考答案。
+- **长任务**　可选择工作文件夹、联网查资料或分工协作。执行期间请保持工作台运行。使用云端 AI 需自行向服务商购买并配置支持工具调用的 API，长任务可能产生更多费用。
+- **操作权限**　先用只读权限体验。操作指定窗口或调用 MCP 工具时，请核对每次授权，只连接可信程序。项目回滚无法撤销外部操作。开发修复可预览改动，工作台核心代码仍由维护者审核。
+
+## 技能市场与语文课件
 
 打开首页或小翼会话栏里的「技能市场」，选择预装的「语文课件制作」。第一次使用可以保留《小圣施威降大圣》，点击「本机起稿」，无需题库或 API 密钥。
 
@@ -24,10 +32,10 @@
 
 | 内容 | 取得方式 | 授权 |
 | --- | --- | --- |
-| Windows 桌面软件 | [官网下载](https://tlzytec.com/#download) | [免费专有软件许可](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/LICENSE.txt)，完整客户端与服务端源码未公开 |
+| Windows 桌面软件 | [官网下载](https://tlzytec.com/#download) | [免费专有软件许可](https://tlzytec.com/workbench/files/af9f86afcaaf5d98724a400aa42be9cb5b47100020cc1aeba20ac1294a652291/LICENSE.txt)，完整客户端与服务端源码未公开 |
 | 小翼教学流程、格式检查、题号匹配、示例与文档 | [教学流程](skills/) 和 [源代码](src/) | [MPL-2.0](LICENSE)，可单独使用和改进 |
 
-详细说明见[隐私说明](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/PRIVACY.md)和[第三方组件声明](https://tlzytec.com/workbench/files/2330eb1b10a8287abd433410a26353e115c644b1e8fcd033f9ab7c53d1f3712a/THIRD_PARTY_NOTICES.txt)。
+详细说明见[隐私说明](https://tlzytec.com/workbench/files/af9f86afcaaf5d98724a400aa42be9cb5b47100020cc1aeba20ac1294a652291/PRIVACY.md)和[第三方组件声明](https://tlzytec.com/workbench/files/af9f86afcaaf5d98724a400aa42be9cb5b47100020cc1aeba20ac1294a652291/THIRD_PARTY_NOTICES.txt)。
 
 ## 给老师 · 选一份流程
 
